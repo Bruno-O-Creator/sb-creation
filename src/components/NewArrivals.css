@@ -1,0 +1,28 @@
+.new-arrivals {
+  padding: 50px 20px;
+  background-color: var(--gris-clair);
+}
+
+.new-arrivals-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .new-arrivals {
+    padding: 70px 80px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

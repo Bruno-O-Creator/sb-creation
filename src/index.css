@@ -1,0 +1,30 @@
+:root {
+  --noir: #111111;
+  --blanc: #ffffff;
+  --gris-clair: #f4f4f2;
+  --gris-texte: #666666;
+  --olive: #6b7a2e;
+  --olive-fonce: #4f5b20;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--blanc);
+  color: var(--noir);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}

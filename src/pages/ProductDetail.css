@@ -1,0 +1,135 @@
+.detail {
+  padding: 30px 20px 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: 70vh;
+}
+
+.detail-retour {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--gris-texte);
+  font-weight: 500;
+}
+
+.detail-retour:hover {
+  color: var(--olive);
+}
+
+.detail-contenu {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.detail-image {
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--gris-clair);
+}
+
+.detail-image img {
+  width: 100%;
+  display: block;
+}
+
+.detail-nom {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.detail-prix {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--olive);
+  margin-bottom: 10px;
+}
+
+.detail-couleur {
+  color: var(--gris-texte);
+  margin-bottom: 22px;
+}
+
+.detail-bloc {
+  margin-bottom: 22px;
+}
+
+.detail-label {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.detail-tailles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.taille-btn {
+  min-width: 48px;
+  padding: 10px 14px;
+  background: var(--blanc);
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.taille-btn:hover {
+  border-color: var(--olive);
+}
+
+.taille-btn.actif {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--blanc);
+}
+
+.detail-quantite {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.detail-quantite button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  width: 30px;
+}
+
+.detail-stock {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--gris-texte);
+}
+
+.detail-ajouter {
+  width: 100%;
+  padding: 16px;
+  background-color: var(--olive);
+  color: var(--blanc);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.detail-ajouter:hover {
+  background-color: var(--olive-fonce);
+}
+
+@media (min-width: 768px) {
+  .detail {
+    padding: 50px 40px 80px;
+  }
+
+  .detail-contenu {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+}

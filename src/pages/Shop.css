@@ -1,0 +1,28 @@
+.shop {
+  padding: 40px 20px;
+  min-height: 70vh;
+}
+
+.shop-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .shop {
+    padding: 60px 80px;
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
