@@ -115,3 +115,78 @@
   .header-menu-btn {
     display: none !important;
   }}
+
+  .menu-fond {
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s;
+}
+
+.menu-fond.ouvert {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 200;
+  width: 80%;
+  max-width: 340px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--noir);
+  color: var(--blanc);
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+}
+
+.menu-mobile.ouvert {
+  transform: translateX(0);
+}
+
+.menu-fermer {
+  align-self: flex-end;
+  background: none;
+  border: none;
+  color: var(--blanc);
+}
+
+.menu-liens {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.menu-liens a {
+  padding: 14px 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  letter-spacing: 3px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.menu-liens a:hover {
+  color: var(--olive);
+}
+
+.menu-slogan {
+  margin-top: auto;
+  color: var(--olive);
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  .menu-mobile,
+  .menu-fond {
+    display: none;
+  }
+}
