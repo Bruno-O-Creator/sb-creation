@@ -1,10 +1,11 @@
-import { useCart } from '../context/CartContext'
 import { Link } from 'react-router-dom'
 import { Search, ShoppingBag, Heart, Menu } from 'lucide-react'
+import { useCart } from '../context/CartContext'
 import './Header.css'
 
 function Header() {
-    const { nombreArticles } = useCart()
+  const { nombreArticles } = useCart()
+
   return (
     <header className="header">
       <button className="header-menu-btn">
@@ -12,7 +13,8 @@ function Header() {
       </button>
 
       <Link to="/" className="header-logo">
-        <img src="/logo.png" alt="SB CREATION" />
+        <span className="logo-sb">SB</span>
+        <span className="logo-creation">CREATION</span>
       </Link>
 
       <nav className="header-nav">
@@ -29,8 +31,8 @@ function Header() {
           <Heart size={22} />
         </button>
         <Link to="/panier" className="header-panier">
-            <ShoppingBag size={22} />
-            {nombreArticles > 0 && <span className="panier-badge">{nombreArticles}</span>}
+          <ShoppingBag size={22} />
+          {nombreArticles > 0 && <span className="panier-badge">{nombreArticles}</span>}
         </Link>
       </div>
     </header>

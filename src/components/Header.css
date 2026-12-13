@@ -5,16 +5,48 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 4px 20px;
+  padding: 14px 20px;
   background-color: var(--noir);
   color: var(--blanc);
 }
 
-.header-logo img {
-  height: 110px;
-  display: block;
+/* Logo texte */
+.header-logo {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 3px;
+  padding-bottom: 6px;
 }
 
+.logo-sb {
+  color: var(--olive);
+}
+
+.logo-creation {
+  color: var(--blanc);
+}
+
+.header-logo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 35%;
+  height: 2px;
+  background-color: var(--olive);
+  transition: width 0.4s;
+}
+
+.header-logo:hover::after {
+  width: 100%;
+}
+
+/* Menu */
 .header-nav {
   display: none;
   gap: 28px;
@@ -25,8 +57,10 @@
   color: var(--olive);
 }
 
+/* Icônes */
 .header-actions {
   display: flex;
+  align-items: center;
   gap: 14px;
 }
 
@@ -42,22 +76,7 @@
   color: var(--olive);
 }
 
-@media (min-width: 768px) {
-  .header-menu-btn {
-    display: none !important;
-  }
-
-  .header-nav {
-    display: flex;
-  }
-}
-
-@media (max-width: 767px) {
-  .header-logo img {
-    height: 60px;
-  }
-}
-
+/* Panier */
 .header-panier {
   position: relative;
   display: flex;
@@ -85,3 +104,14 @@
   align-items: center;
   justify-content: center;
 }
+
+/* Ordinateur */
+@media (min-width: 768px) {
+  .header-logo {
+    font-size: 38px;
+    letter-spacing: 4px;
+  }
+
+  .header-menu-btn {
+    display: none !important;
+  }
