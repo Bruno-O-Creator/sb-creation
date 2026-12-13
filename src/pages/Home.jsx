@@ -1,15 +1,18 @@
-
-
 import Hero from '../components/Hero'
 import Categories from '../components/Categories'
 import NewArrivals from '../components/NewArrivals'
+import Reveal from '../components/Reveal'
 
 function Home() {
   return (
     <main>
       <Hero />
-      <Categories />
-      <NewArrivals />
+      <Reveal>
+        <Categories />
+      </Reveal>
+      <Reveal>
+        <NewArrivals />
+      </Reveal>
     </main>
   )
 }

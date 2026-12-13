@@ -1,5 +1,6 @@
 import { useProducts } from '../context/ProductsContext'
 import ProductCard from '../components/ProductCard'
+import Reveal from '../components/Reveal'
 import './Shop.css'
 
 function Shop() {
@@ -10,8 +11,10 @@ function Shop() {
       <h1 className="shop-title">Boutique</h1>
 
       <div className="shop-grid">
-        {products.map((produit) => (
-          <ProductCard key={produit.id} produit={produit} />
+        {products.map((produit, i) => (
+          <Reveal key={produit.id} delay={(i % 4) * 0.08}>
+            <ProductCard produit={produit} />
+          </Reveal>
         ))}
       </div>
     </main>

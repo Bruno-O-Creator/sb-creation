@@ -70,3 +70,20 @@
     font-size: 64px;
   }
 }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-3d {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}

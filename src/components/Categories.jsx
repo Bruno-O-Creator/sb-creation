@@ -14,7 +14,7 @@ function Categories() {
             to={`/boutique/${cat.slug}`}
             className="categorie-card"
           >
-            <span className="categorie-emoji">{cat.emoji}</span>
+            <img src={cat.image} alt={cat.nom} loading="lazy" />
             <span className="categorie-nom">{cat.nom}</span>
           </Link>
         ))}
