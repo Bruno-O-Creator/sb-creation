@@ -1,3 +1,4 @@
+import Contact from './pages/Contact'
 import AdminProduits from './pages/AdminProduits'
 import Admin from './pages/Admin'
 import AdminLogin from './pages/AdminLogin'
@@ -13,6 +14,7 @@ function App() {
     <div>
       <Header />
       <Routes>
+        <Route path="/contact" element={<Contact />} />
         <Route path="/admin/produits" element={<AdminProduits />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/admin/login" element={<AdminLogin />} />
